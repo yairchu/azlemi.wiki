@@ -6,6 +6,8 @@
 נחמד. שואל את המשתמש שאלות כלליות וערוכות
 ## <a href="https://www.playbuzz.com/yonose10/12-25-2014-8-42-05-am"> איזו מפלגה משקפת את דעותיך? (playbuzz) </a> ##
 נחמד. הכל שאלות עמדה כללית שנבחרו ע״י היוצר
+## <a href="http://imgur.com/GAnKGrA"> התרשים זרימה הזה שאנשים משתפים בפייס </a> ##
+פשטני ומגמתי?
 # משימות #
 ## לסיים את שינוי העיצוב ##
 [תמר הכינה עיצוב מהמם כתמונת מוק-אפ](https://drive.google.com/file/d/0B27N-2-Pp5LrLU5VQ1FwOHNxNV9oeHZuNVBHOHlWUllENmpN/view?usp=sharing)
